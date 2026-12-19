@@ -1,21 +1,36 @@
 <div align="center">
 
-  <!-- ======================== HEADER UI WINDOW (ICE BLUE & MINT BLUE) ======================== -->
-  <a href="https://github.com/CARLEELTECH0">
+  <!-- ======================== HEADER UI WINDOW ======================== -->
+  <a href="https://carleeltech.netlify.app">
     <img src="assets/header.svg" alt="CARLEELTECH - Jimoh Khalilulah Olamilekan Header UI" width="100%" />
   </a>
 
   <br/><br/>
 
+  <!-- ======================== PRIMARY LINKS ======================== -->
+  <a href="https://carleeltech.netlify.app">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-carleeltech.netlify.app-0A84FF?style=for-the-badge&logo=netlify&logoColor=FFFFFF" alt="Live Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://ng.linkedin.com/in/carleeltech">
+    <img src="https://img.shields.io/badge/LinkedIn-carleeltech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:jimohkhalilulaholamilekan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-5EEAD4?style=for-the-badge&logo=gmail&logoColor=040914" alt="Email" />
+  </a>
+
+  <br/><br/>
+
   <!-- ======================== ANIMATED TYPING BANNER ======================== -->
-  <a href="https://github.com/CARLEELTECH0">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=850&lines=Jimoh+Khalilulah+Olamilekan+(Carleel);Mechatronics+Engineering+%40+LASUSTECH;Autonomous+AI+Systems+%26+Multi-Agent+Architectures;Embedded+Robotics+%7C+ESP32-S3+%7C+FreeRTOS+%7C+Edge+AI;Parametric+3D+CAD+(FreeCAD)+%26+Custom+PCBs+(KiCad);Bridging+Physical+Silicon+with+Autonomous+Intelligence" alt="Dynamic Typing SVG" />
+  <a href="https://carleeltech.netlify.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=850&lines=Khalilulah+Olamilekan+Jimoh+(CARLEEL);Founder+%26+Lead+Mechatronics+Architect+%40+CARLEELTECH;BEng.+Mechatronics+Engineering+%40+LASUSTECH;Robotics+%7C+Edge+AI+%7C+Parametric+CAD+%7C+Autonomous+Agents;Building+Physical+Silicon+with+Autonomous+Intelligence" alt="Dynamic Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- ======================== TERMINAL NEOFETCH BIO ======================== -->
-  <a href="https://github.com/CARLEELTECH0">
+  <a href="https://carleeltech.netlify.app">
     <img src="assets/terminal.svg" alt="Cyber Terminal Profile Telemetry" width="100%" />
   </a>
 
@@ -31,9 +46,39 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <h3 align="left">🌱 CARLEELTECH FarmOS <sub><code>Pre-Seed / Stealth</code></sub></h3>
+      <p align="left">
+        <b>Offline-resilient wireless spatial operations platform</b> for mixed farms — unifying catfish ponds, poultry houses, irrigated crop fields, and off-grid solar/battery telemetry in one mobile PWA.
+      </p>
+      <p align="left">
+        <img src="https://img.shields.io/badge/AgriTech-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/Offline--First%20PWA-7DD3FC?style=flat-square" />
+        <img src="https://img.shields.io/badge/Proprietary-334155?style=flat-square" />
+      </p>
+      <p align="left">
+        <a href="https://github.com/CARLEELTECH0/carleeltech-farmos"><b>Executive Overview →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">🏜️ ArchRover <sub><code>Pre-Seed / Stealth</code></sub></h3>
+      <p align="left">
+        <b>Autonomous subterranean exploration &amp; field robotics platform</b> engineered for archaeological survey and hazardous-environment reconnaissance. Core firmware and CAD remain proprietary.
+      </p>
+      <p align="left">
+        <img src="https://img.shields.io/badge/Field%20Robotics-0A84FF?style=flat-square" />
+        <img src="https://img.shields.io/badge/Edge%20Vision-5EEAD4?style=flat-square" />
+        <img src="https://img.shields.io/badge/Proprietary-334155?style=flat-square" />
+      </p>
+      <p align="left">
+        <a href="https://github.com/CARLEELTECH0/archrover"><b>Executive Overview →</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="left">🤖 Tankbot 2025 (Raspberry Pi 4B Edition)</h3>
       <p align="left">
-        <b>Autonomous tracked mobile rover</b> ported from STM32 to Raspberry Pi 4B. Features real-time touch UI web controller, dual ultrasonic collision avoidance, camera live-streaming & precision motor PWM control.
+        <b>Autonomous tracked mobile rover</b> ported from STM32 to Raspberry Pi 4B. Features OpenCV live streaming, dual ultrasonic collision avoidance, PWM motor control, and a WebSocket mobile touch UI.
       </p>
       <p align="left">
         <img src="https://img.shields.io/badge/Raspberry%20Pi%204B-7DD3FC?style=flat-square&logo=Raspberry-Pi&logoColor=040914" />
@@ -46,82 +91,78 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">⚡ ESP32 Smart Panel & Circuit Breaker</h3>
+      <h3 align="left">🐔 Poultry Health Edge AI Monitor</h3>
       <p align="left">
-        <b>Enterprise IoT energy distribution panel</b> replacing mechanical sub-panels with software-defined tripping breakers, PZEM-004T AC power telemetry, hazard trip algorithms & AI MCP agent control.
+        <b>Offline Raspberry Pi 4B + TensorFlow Lite 1D-CNN</b> acoustic and environmental monitor analyzing MFCC flock audio alongside temperature, humidity, and NH₃ sensors with danger-streak SMS alerts.
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/ESP32-5EEAD4?style=flat-square&logo=Espressif&logoColor=040914" />
-        <img src="https://img.shields.io/badge/FreeRTOS-7DD3FC?style=flat-square&logo=FreeRTOS&logoColor=040914" />
-        <img src="https://img.shields.io/badge/C%2B%2B-2DD4BF?style=flat-square&logo=C%2B%2B&logoColor=040914" />
-        <img src="https://img.shields.io/badge/MCP%20Server-38BDF8?style=flat-square&logo=Anthropic&logoColor=040914" />
+        <img src="https://img.shields.io/badge/Raspberry%20Pi%204B-7DD3FC?style=flat-square&logo=Raspberry-Pi&logoColor=040914" />
+        <img src="https://img.shields.io/badge/TensorFlow%20Lite-5EEAD4?style=flat-square&logo=TensorFlow&logoColor=040914" />
+        <img src="https://img.shields.io/badge/Python-38BDF8?style=flat-square&logo=Python&logoColor=040914" />
       </p>
       <p align="left">
-        <a href="https://github.com/CARLEELTECH0/CARLEELTECH0"><b>View Architecture & Spec →</b></a>
+        <a href="https://github.com/CARLEELTECH0/poultry-iot"><b>Explore Repository →</b></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">🧠 Hermes Autonomous Agent Platform</h3>
+      <h3 align="left">💳 PayBack AI <sub><code>PayPal AI Hackathon 2026</code></sub></h3>
       <p align="left">
-        <b>Modular enterprise autonomous AI agent platform</b> engineered with modular tool calling, multi-interface architectures (terminal TUI in React Ink, web dashboard, and WhatsApp/Matrix bridges).
+        <b>Autonomous chargeback defense &amp; retention copilot</b> helping merchants contest disputes and recover revenue with automated evidence workflows.
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/Python%203.11-7DD3FC?style=flat-square&logo=Python&logoColor=040914" />
-        <img src="https://img.shields.io/badge/React%20Ink-5EEAD4?style=flat-square&logo=React&logoColor=040914" />
-        <img src="https://img.shields.io/badge/Docker%20Compose-38BDF8?style=flat-square&logo=Docker&logoColor=040914" />
-        <img src="https://img.shields.io/badge/Matrix%20Bridge-2DD4BF?style=flat-square&logo=Matrix&logoColor=040914" />
+        <img src="https://img.shields.io/badge/React-5EEAD4?style=flat-square&logo=React&logoColor=040914" />
+        <img src="https://img.shields.io/badge/JavaScript-7DD3FC?style=flat-square&logo=JavaScript&logoColor=040914" />
+        <img src="https://img.shields.io/badge/Netlify-2DD4BF?style=flat-square&logo=Netlify&logoColor=040914" />
       </p>
       <p align="left">
-        <a href="https://github.com/CARLEELTECH0/CARLEELTECH0-ecc"><b>Explore Platform →</b></a>
+        <a href="https://payback-ai-copilot.netlify.app"><b>Live Demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/CARLEELTECH0/payback-ai"><b>Repository →</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">🏢 BizLift AI Transformation Engine</h3>
+      <h3 align="left">🔎 Scout on FalkorDB <sub><code>Graph Hacks 2026</code></sub></h3>
       <p align="left">
-        <b>Production-deployed AI adoption platform</b> delivering diagnostic enterprise roadmaps, ROI projections & actionable AI integration pipelines for businesses. Live in production on Vercel.
+        <b>Autonomous enterprise knowledge &amp; security investigator</b> powered by FalkorDB graph memory for WeMakeDevs &amp; FalkorDB Graph Hacks 2026.
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/React%2019-5EEAD4?style=flat-square&logo=React&logoColor=040914" />
-        <img src="https://img.shields.io/badge/TypeScript-7DD3FC?style=flat-square&logo=TypeScript&logoColor=040914" />
-        <img src="https://img.shields.io/badge/Gemini%20API-38BDF8?style=flat-square&logo=Google&logoColor=040914" />
+        <img src="https://img.shields.io/badge/Python-7DD3FC?style=flat-square&logo=Python&logoColor=040914" />
+        <img src="https://img.shields.io/badge/FalkorDB-5EEAD4?style=flat-square" />
+        <img src="https://img.shields.io/badge/Graph%20Agents-38BDF8?style=flat-square" />
+      </p>
+      <p align="left">
+        <a href="https://github.com/CARLEELTECH0/scout-falkordb"><b>Explore Repository →</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">🏥 MEDINE Recovery Leverage Engine</h3>
+      <p align="left">
+        <b>10Alytics Global Hackathon 2026 (SDG 3/12 — #8 Public Vote, 217k pts).</b> Shock-decomposition, peer-matched benchmarking, and constrained health-resource allocation platform.
+      </p>
+      <p align="left">
+        <img src="https://img.shields.io/badge/Analytics-7DD3FC?style=flat-square" />
+        <img src="https://img.shields.io/badge/SDG%203%2F12-10B981?style=flat-square" />
         <img src="https://img.shields.io/badge/Vercel-2DD4BF?style=flat-square&logo=Vercel&logoColor=040914" />
       </p>
       <p align="left">
-        <a href="https://eternal-magnetar.vercel.app" target="_blank"><b>Launch Live Application ↗</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🛡️ AutoPay Nigeria & ResolveNG</h3>
-      <p align="left">
-        <b>Fintech automated recurring payments & dispute engine</b> featuring SHA-256 evidence validation, distributed job queues (BullMQ/Redis), and automated bank debit dispute resolution.
-      </p>
-      <p align="left">
-        <img src="https://img.shields.io/badge/Next.js%2016-7DD3FC?style=flat-square&logo=Next.js&logoColor=040914" />
-        <img src="https://img.shields.io/badge/PostgreSQL%2016-5EEAD4?style=flat-square&logo=PostgreSQL&logoColor=040914" />
-        <img src="https://img.shields.io/badge/Redis-38BDF8?style=flat-square&logo=Redis&logoColor=040914" />
-        <img src="https://img.shields.io/badge/BullMQ-2DD4BF?style=flat-square&logo=npm&logoColor=040914" />
-      </p>
-      <p align="left">
-        <a href="https://github.com/CARLEELTECH0"><b>Explore Fintech Suite →</b></a>
+        <a href="https://medine-10alytics-health.vercel.app"><b>Live Demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/CARLEELTECH0/10alytics-health"><b>Repository →</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">🦿 ELLA AI Wearable & SignalBridge</h3>
+      <h3 align="left">🧠 Jimoh OS &amp; ESP32 / CAD MCP Suite</h3>
       <p align="left">
-        <b>Assistive edge IoT firmware and wearable enclosure</b>. Streams real-time speech-to-sign avatar vectors over WebSocket on ESP32-C3 with parametric snap-fit 3D CAD enclosures designed in FreeCAD 1.0.
+        <b>Clean-room dual-brain robotics architecture</b> (H3YBrain + Graphify, 1 kHz J-Runner C++ spine, C-HAL kinematics, JSPP right-to-repair) plus ESP32 smart breaker &amp; FreeCAD/KiCad MCP tools.
       </p>
       <p align="left">
-        <img src="https://img.shields.io/badge/FreeCAD%201.0-5EEAD4?style=flat-square&logo=FreeCAD&logoColor=040914" />
-        <img src="https://img.shields.io/badge/ESP--IDF%20v5-7DD3FC?style=flat-square&logo=Espressif&logoColor=040914" />
+        <img src="https://img.shields.io/badge/C%2B%2B%201kHz-7DD3FC?style=flat-square&logo=C%2B%2B&logoColor=040914" />
         <img src="https://img.shields.io/badge/KiCad%20EDA-2DD4BF?style=flat-square&logo=KiCad&logoColor=040914" />
-        <img src="https://img.shields.io/badge/3D%20CAD-38BDF8?style=flat-square&logo=Autodesk&logoColor=040914" />
+        <img src="https://img.shields.io/badge/FreeCAD%201.0-5EEAD4?style=flat-square&logo=FreeCAD&logoColor=040914" />
+        <img src="https://img.shields.io/badge/MCP-38BDF8?style=flat-square" />
       </p>
       <p align="left">
-        <a href="https://github.com/CARLEELTECH0"><b>Inspect Hardware & CAD →</b></a>
+        <a href="https://carleeltech.netlify.app/#architecture"><b>Inspect Architecture ↗</b></a>
       </p>
     </td>
   </tr>
@@ -137,18 +178,18 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left">🤖 Embedded Systems & Robotics</h4>
+      <h4 align="left">🤖 Embedded Systems &amp; Robotics</h4>
       <p align="left">
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=c,cpp,python,rust,arduino,raspberrypi,linux,bash&theme=dark" alt="Embedded and Robotics Skills" />
         </a>
       </p>
       <p align="left">
-        <code>ESP32-S3/C3</code> • <code>ESP-IDF v5</code> • <code>FreeRTOS</code> • <code>STM32</code> • <code>Sensors (PZEM, Ultrasonic, DHT)</code> • <code>Motor Drivers (L298N, PWM)</code>
+        <code>ESP32-S3/C3</code> • <code>ESP-IDF v5</code> • <code>FreeRTOS</code> • <code>STM32</code> • <code>PZEM-004T</code> • <code>L298N / PWM</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="left">📐 Hardware Design & 3D CAD</h4>
+      <h4 align="left">📐 Hardware Design &amp; 3D CAD</h4>
       <p align="left">
         <img src="https://img.shields.io/badge/KiCad%20EDA-4--Layer%20PCB-7DD3FC?style=for-the-badge&logo=KiCad&logoColor=040914" />
         <img src="https://img.shields.io/badge/FreeCAD%201.0-Parametric-5EEAD4?style=for-the-badge&logo=FreeCAD&logoColor=040914" />
@@ -157,31 +198,31 @@
         <img src="https://img.shields.io/badge/OpenSCAD-Scripted%20CAD-BAE6FD?style=for-the-badge&logo=OpenSCAD&logoColor=040914" />
       </p>
       <p align="left">
-        <code>RF Antenna 50Ω Matching</code> • <code>Power Circuitry</code> • <code>Enclosure Mechanics</code> • <code>Involute Gear Generation</code>
+        <code>RF 50Ω Matching</code> • <code>Power Circuitry</code> • <code>Snap-Fit Enclosures</code> • <code>Involute Gears</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="left">🧠 Autonomous AI & Intelligent Systems</h4>
+      <h4 align="left">🧠 Autonomous AI &amp; Intelligent Systems</h4>
       <p align="left">
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,fastapi,flask&theme=dark" alt="AI Skills" />
         </a>
       </p>
       <p align="left">
-        <code>Model Context Protocol (MCP)</code> • <code>Autonomous Agent Loops</code> • <code>Google Gemini API</code> • <code>MediaPipe Hands & Vision</code> • <code>Edge AI 1D-CNN Audio</code>
+        <code>MCP Servers</code> • <code>FalkorDB Graph Agents</code> • <code>Gemini API</code> • <code>MediaPipe</code> • <code>TFLite 1D-CNN</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="left">🌐 Full-Stack, Cloud & DevOps</h4>
+      <h4 align="left">🌐 Full-Stack, Cloud &amp; DevOps</h4>
       <p align="left">
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,postgres,redis,docker,git,github,vscode&theme=dark" alt="Full Stack Skills" />
         </a>
       </p>
       <p align="left">
-        <code>Next.js 16 (App Router)</code> • <code>BullMQ</code> • <code>Express.js</code> • <code>WebSockets</code> • <code>Docker Compose</code> • <code>Linux Admin</code>
+        <code>Next.js 16</code> • <code>React 19</code> • <code>BullMQ</code> • <code>Express.js</code> • <code>WebSockets</code> • <code>Docker</code>
       </p>
     </td>
   </tr>
@@ -226,26 +267,29 @@
 </p>
 
 <div align="center">
+  <a href="https://carleeltech.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-carleeltech.netlify.app-0A84FF?style=for-the-badge&logo=netlify&logoColor=FFFFFF" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://ng.linkedin.com/in/carleeltech">
+    <img src="https://img.shields.io/badge/LinkedIn-carleeltech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="mailto:jimohkhalilulaholamilekan@gmail.com">
     <img src="https://img.shields.io/badge/Email-jimohkhalilulaholamilekan%40gmail.com-7DD3FC?style=for-the-badge&logo=gmail&logoColor=040914" alt="Email" />
   </a>
   &nbsp;
   <a href="https://wa.me/2347081433528">
-    <img src="https://img.shields.io/badge/Direct%20Call%20%2F%20WhatsApp-07081433528-5EEAD4?style=for-the-badge&logo=whatsapp&logoColor=040914" alt="WhatsApp / Phone" />
+    <img src="https://img.shields.io/badge/WhatsApp-+234%20708%20143%203528-5EEAD4?style=for-the-badge&logo=whatsapp&logoColor=040914" alt="WhatsApp / Phone" />
   </a>
   &nbsp;
   <a href="https://github.com/CARLEELTECH0">
     <img src="https://img.shields.io/badge/GitHub-CARLEELTECH0-2DD4BF?style=for-the-badge&logo=github&logoColor=040914" alt="GitHub" />
   </a>
-  &nbsp;
-  <a href="https://eternal-magnetar.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio%20Demo-BizLift%20AI-BAE6FD?style=for-the-badge&logo=vercel&logoColor=040914" alt="Portfolio" />
-  </a>
 
   <br/><br/>
 
-  <!-- Terminal Footer Status Line -->
-  <code>[Process exited with status 0] — Available for Robotics, Embedded IoT &amp; Autonomous AI Engineering Roles</code>
+  <code>[Process exited with status 0] — Open for Robotics, Embedded IoT, Autonomous AI &amp; Pre-Seed Partnerships</code>
 
   <br/><br/>
 
