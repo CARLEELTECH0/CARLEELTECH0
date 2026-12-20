@@ -1,15 +1,15 @@
 <div align="center">
 
   <!-- ======================== HEADER UI WINDOW ======================== -->
-  <a href="https://carleeltech.netlify.app">
+  <a href="https://carleeltech.com.ng">
     <img src="assets/header.svg" alt="CARLEELTECH - Jimoh Khalilulah Olamilekan Header UI" width="100%" />
   </a>
 
   <br/><br/>
 
   <!-- ======================== PRIMARY LINKS ======================== -->
-  <a href="https://carleeltech.netlify.app">
-    <img src="https://img.shields.io/badge/Live%20Portfolio-carleeltech.netlify.app-0A84FF?style=for-the-badge&logo=netlify&logoColor=FFFFFF" alt="Live Portfolio" />
+  <a href="https://carleeltech.com.ng">
+    <img src="https://img.shields.io/badge/Official%20Site-carleeltech.com.ng-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Official Website" />
   </a>
   &nbsp;
   <a href="https://ng.linkedin.com/in/carleeltech">
@@ -23,14 +23,14 @@
   <br/><br/>
 
   <!-- ======================== ANIMATED TYPING BANNER ======================== -->
-  <a href="https://carleeltech.netlify.app">
+  <a href="https://carleeltech.com.ng">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=850&lines=Khalilulah+Olamilekan+Jimoh+(CARLEEL);Founder+%26+Lead+Mechatronics+Architect+%40+CARLEELTECH;BEng.+Mechatronics+Engineering+%40+LASUSTECH;Robotics+%7C+Edge+AI+%7C+Parametric+CAD+%7C+Autonomous+Agents;Building+Physical+Silicon+with+Autonomous+Intelligence" alt="Dynamic Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- ======================== TERMINAL NEOFETCH BIO ======================== -->
-  <a href="https://carleeltech.netlify.app">
+  <a href="https://carleeltech.com.ng">
     <img src="assets/terminal.svg" alt="Cyber Terminal Profile Telemetry" width="100%" />
   </a>
 
@@ -162,7 +162,7 @@
         <img src="https://img.shields.io/badge/MCP-38BDF8?style=flat-square" />
       </p>
       <p align="left">
-        <a href="https://carleeltech.netlify.app/#architecture"><b>Inspect Architecture ↗</b></a>
+        <a href="https://carleeltech.com.ng/#architecture"><b>Inspect Architecture ↗</b></a>
       </p>
     </td>
   </tr>
@@ -267,13 +267,31 @@
 </p>
 
 <div align="center">
-  <a href="https://carleeltech.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-carleeltech.netlify.app-0A84FF?style=for-the-badge&logo=netlify&logoColor=FFFFFF" alt="Portfolio" />
+  <a href="https://carleeltech.com.ng">
+    <img src="https://img.shields.io/badge/Website-carleeltech.com.ng-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Website" />
   </a>
   &nbsp;
   <a href="https://ng.linkedin.com/in/carleeltech">
     <img src="https://img.shields.io/badge/LinkedIn-carleeltech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
+  &nbsp;
+  <a href="https://x.com/Carleel_Ai">
+    <img src="https://img.shields.io/badge/X-@Carleel__Ai-000000?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/carleeltech/">
+    <img src="https://img.shields.io/badge/Instagram-@carleeltech-E4405F?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@carleeltech">
+    <img src="https://img.shields.io/badge/TikTok-@carleeltech-010101?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok" />
+  </a>
+  <br/>
+  <a href="https://t.me/carleel_ai">
+    <img src="https://img.shields.io/badge/Telegram-@carleel__ai-26A5E4?style=for-the-badge&logo=telegram&logoColor=FFFFFF" alt="Telegram" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Discord-carleel__ai-5865F2?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord: carleel_ai" />
   &nbsp;
   <a href="mailto:jimohkhalilulaholamilekan@gmail.com">
     <img src="https://img.shields.io/badge/Email-jimohkhalilulaholamilekan%40gmail.com-7DD3FC?style=for-the-badge&logo=gmail&logoColor=040914" alt="Email" />
