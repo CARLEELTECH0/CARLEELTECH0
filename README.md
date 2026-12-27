@@ -230,7 +230,58 @@
 
 <br/>
 
-<!-- ======================== 03. REAL-TIME TELEMETRY & ACTIVITY ======================== -->
+<!-- ======================== 03. ACHIEVEMENTS & CERTIFICATIONS ======================== -->
+<p align="center">
+  <img src="assets/section-achievements.svg" alt="Achievements and Certifications" width="100%" />
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="33.3%" valign="top">
+      <p align="center">
+        <a href="https://carleeltech.com.ng/#achievements">
+          <img src="assets/certs/cert-asq-tetfund-simulator-2026.jpg" alt="ASQ Development and Training UK / TETFund Advanced Simulator-Based Training Certificate" width="100%" />
+        </a>
+      </p>
+      <h4 align="left">🏗️ Advanced Simulator-Based Training</h4>
+      <p align="left">
+        <b>ASQ Development &amp; Training UK · Sammax Global Services · TETFund</b><br/>
+        <code>02–06 Nov 2026</code> · ITF House, Abuja<br/>
+        Practical &amp; theoretical training across plant, machinery, and HGV driving simulators.
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p align="center">
+        <a href="https://carleeltech.com.ng/#achievements">
+          <img src="assets/certs/cert-wro-future-innovators-2026.jpg" alt="WRO Nigeria National Tournament Future Innovators Senior Category Certificate" width="76%" />
+        </a>
+      </p>
+      <h4 align="left">🤖 WRO Nigeria — Future Innovators</h4>
+      <p align="left">
+        <b>World Robot Olympiad Nigeria · ArcLights Foundation · ASTRO League Africa</b><br/>
+        <code>11 Jul 2026</code> · The Podium, Lekki, Lagos<br/>
+        Senior Category National Tournament competitor (<i>Robots Meet Culture</i> — ArchRover).
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p align="center">
+        <a href="https://carleeltech.com.ng/#achievements">
+          <img src="assets/certs/cert-cavista-hackathon-2026.jpg" alt="Cavista Technologies Hackathon 2026 Certificate of Participation" width="100%" />
+        </a>
+      </p>
+      <h4 align="left">⚡ Cavista Technologies Hackathon</h4>
+      <p align="left">
+        <b>Cavista Technologies Nigeria</b><br/>
+        <code>22 Feb 2026</code> · Welcome Centre Hotels, Ikeja, Lagos<br/>
+        Certificate of Participation recognizing problem-solving, analytical skills, and teamwork.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ======================== 04. REAL-TIME TELEMETRY & ACTIVITY ======================== -->
 <p align="center">
   <img src="assets/section-telemetry.svg" alt="Real-Time Telemetry & Activity" width="100%" />
 </p>
@@ -261,7 +312,7 @@
 
 <br/>
 
-<!-- ======================== 04. NEURAL UPLINK & GET IN TOUCH ======================== -->
+<!-- ======================== 05. NEURAL UPLINK & GET IN TOUCH ======================== -->
 <p align="center">
   <img src="assets/section-connect.svg" alt="Neural Uplink & Connect" width="100%" />
 </p>
