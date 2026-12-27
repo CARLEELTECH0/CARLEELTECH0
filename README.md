@@ -277,6 +277,32 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" colspan="2" valign="top">
+      <p align="center">
+        <a href="https://carleeltech.com.ng/#achievements">
+          <img src="assets/certs/cert-hp-life-ai-business-2025.jpg" alt="HP LIFE HP Foundation AI for Business Professionals Certificate of Completion" width="70%" />
+        </a>
+      </p>
+      <h4 align="left">🎓 AI for Business Professionals</h4>
+      <p align="left">
+        <b>HP LIFE · HP Foundation</b> · <code>01 Aug 2025</code> · Serial <code>c9e8a577-887b-42ff-907f-a4329ae1a2f4</code><br/>
+        Certificate of Completion in standalone &amp; integrated AI tools, prompt engineering, and ethical business AI adoption.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">🕸️ WeMakeDevs &amp; FalkorDB — Graph Hacks 2026</h4>
+      <p align="left">
+        <b>WeMakeDevs · FalkorDB</b> · <code>Oct 2026</code> · Global Online<br/>
+        Certified hackathon builder for <i>Graph Hacks: Context for AI Agents</i> — engineered <a href="https://github.com/CARLEELTECH0/scout-falkordb"><b>SCOUT</b></a> (autonomous enterprise knowledge &amp; security graph investigator) across all three tracks.
+      </p>
+      <p align="left">
+        <img src="https://img.shields.io/badge/WeMakeDevs-7DD3FC?style=flat-square" />
+        <img src="https://img.shields.io/badge/FalkorDB-5EEAD4?style=flat-square" />
+        <img src="https://img.shields.io/badge/All%203%20Tracks-10B981?style=flat-square" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 <br/>
